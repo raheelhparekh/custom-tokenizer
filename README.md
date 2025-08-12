@@ -24,6 +24,8 @@ The main screen features a central text area for input. Below it, you'll see a l
 ### Highlighting in Action  
 When you hover over a token ID (e.g., `4`), the corresponding word in the original text (e.g., `"hello"`) is instantly highlighted with a colored background. This visual feedback makes it clear how the text is being broken down and mapped to its numerical representation.
 
+![Tokenizer Playground](./public/tokenizer.webp)
+
 ---
 
 
